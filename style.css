@@ -1,0 +1,12 @@
+:root { --paper: #F3EEE3; --ink: #1F2A44; --stamp: #C8402F; --muted: #5B6478; --rule: #D9D1C1; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 -apple-system, "Segoe UI", Roboto, Inter, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 48px 24px 72px; }
+h1 { font-family: Georgia, "Zilla Slab", serif; font-size: 2.2rem; line-height: 1.2; margin: 0 0 8px; }
+h2 { font-family: Georgia, "Zilla Slab", serif; font-size: 1.35rem; margin: 2.2rem 0 0.5rem; }
+p, li { margin: 0.5rem 0; }
+a { color: var(--stamp); }
+.meta { color: var(--muted); font-size: 0.95rem; margin-bottom: 2rem; }
+.stamp { display: inline-block; border: 3px solid var(--stamp); color: var(--stamp); border-radius: 50%; padding: 18px 14px; font: 600 0.8rem/1.2 ui-monospace, "IBM Plex Mono", monospace; letter-spacing: 0.08em; transform: rotate(-8deg); margin-bottom: 24px; text-align: center; }
+.card { background: #FDFBF6; border: 1px solid var(--rule); border-radius: 14px; padding: 4px 22px 14px; margin: 1.2rem 0; }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.9rem; }
